@@ -6,6 +6,8 @@ On a alors pu pour la première fois discuter avec une "intelligence artificiell
 
 Entre guillemets, évidemment car l'outil mis à notre disposition peut nous apparaître effectivement "intelligent", et sous certains aspects donner l'illusion que l'on est en présence d'une intelligence qui "réfléchit" ou "pense", mais ce n'est pas le cas. 
 
+Cette vidéo de [Science Etonnante](https://www.youtube.com/watch?v=CsQNF9s78Nc) permet de faire la clarté sur la manière dont une intelligence artificielle comprend notre langage.
+
 Ce qui se cache derrière, ce sont en fait des probabilités statistiques. Le rôle d'un modèle de langage (ou LLM) est de prédire statistiquement le mot le plus probable qui vient à la suite d'une suite déjà connue de mots. 
 
 Pour ce faire, le modèle de langage a été "alimenté" ou "entrainé" avec des milliards de documents, et sources différentes, pages internet... Et c'est ce qui va déterminer les "compétences du modèle".
