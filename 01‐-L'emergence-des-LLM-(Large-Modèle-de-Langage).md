@@ -25,6 +25,7 @@ Dans la foulée, d'autres outils, avec chacun leur spécificité ont permis d'ut
 Cette technologie devient accessible à tout le monde, et contrairement à l'entrainement qui nécessite encore l'utilisation de carte graphique puissante (GPU), l'inférence (utilisation des LLM) peut très bien se dérouler, sur un ordinateur grand public pour un prix raisonnable.
 Et nous allons voir comment dans le prochain chapitre. 
 
+Pour continuer à explorer l'intelligence artificielle des LLMs, et comprendre comment chacun peut l'utiliser, attaquons nous au chapitre suivant qui sera un peu plus technique, mais totalement abordable : 
 [02- Un LLM en local](https://github.com/scenaristeur/igora-reloaded/wiki/02%E2%80%90-Un-LLM-en-local)
 
 
